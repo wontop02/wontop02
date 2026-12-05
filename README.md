@@ -1,6 +1,6 @@
 ### Hi, I'm Juyoung Won 👋
 
-Backend developer at Woowa Tech Course (8th cohort, Backend Track). I mainly work with Java and Spring.
+Backend developer. I mainly work with Java and Spring.
 
 ### Projects
 
